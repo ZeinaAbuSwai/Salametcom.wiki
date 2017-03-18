@@ -36,7 +36,7 @@ We use a hybrid of waterfall and Scrum processes.
 | 4 | Changes in the requirements document | Low | Decide on a design rich in components|
 
 ### Initial Architecture
-![see here](https://drive.google.com/file/d/0B9dUOJrFnmBOaGIycXJYLVlIN1k/view?usp=sharing)
+![alt text](https://ibb.co/hYBw8v)
 
 ### Code Sharing
 The code will be shared on [Github](https://github.com/ZeinaAbuSwai/Salametcom)
