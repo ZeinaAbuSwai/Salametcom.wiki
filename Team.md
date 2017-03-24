@@ -36,6 +36,8 @@ that they are unable to get otherwise, to organize fun-days for children who are
 ### Other stakeholders in the project
 
 - Course team
+- Volunteers.
+- Donors.
 
 ## Team Values
 
