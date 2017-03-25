@@ -23,13 +23,80 @@ Users – the management of the organization and the volunteers.
 The volunteers - people who are interested in contributing to the organization or visiting the hospitals.
 
 ## Use cases
-### Actor & Stakeholגerד Table
+### Actor & Stakeholders
+Organization's administrators, volunteers, donors, people in need for help.
 
 ### Main Use-case Diagram
 ![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametcomUseCase.jpg)
 ### UC1
+|Name of the scenario|Enter a schedule according to needs|
+|---|---|
+|Leading actor|The volunteer|
+|Purpose|The volunteer wants to enter the hours during which he can volunteer|
+|Scope|Schedule|
+|Level|The volunteers|
+|Stakeholders and interests|Volunteer: wants to enter the hours he or she can attend. <br>Manager: Interested in knowing what times the volunteer can be present|
+|Description|The volunteer decides for which event he can volunteer according to his needs and the hours when he can be present|
+|Trigger|The volunteer enters the system and chooses the option of entering a system of hours according to the needs|
+|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
+|Successful termination conditions|The volunteer saves the data he entered|
+|Termination failure conditions|Failed to enter hours|
+|A major success scenario|1. The volunteer enters the system and identifies as a volunteer.<br>2. The volunteer clicks on entering a system of hours according to the needs.<br>3. The volunteer brings the hours he wants to volunteer.<br>4. The volunteer clicks "Ok".|
+|Extensions (Errors)|The system can not confirm/save the schedule data entered by the volunteer|
+|Alternative scenarios|The system will be in a state where it requests to re-enter hours|
 
 ### UC2
+|Name of the scenario|Cooking food once a week|
+|---|---|
+|Leading actor|The volunteer|
+|Purpose|The volunteer wants to cook food for people in need|
+|Scope|Cooking|
+|Level|The volunteers|
+|Stakeholders and interests|The Volunteer:  want to cook food this week <br>The manager: would like to know which of the volunteers is cooking food for the current week|
+|Description|The volunteer decides that he wants to cook food for this week and specifies the type of cooking.|
+|Trigger|The volunteer enters the system and chooses the option of cooking food|
+|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
+|Successful termination conditions|The volunteer saves the data he entered|
+|Termination failure conditions|Feed type not accepted|
+|A major success scenario|1. The volunteer enters the system and identifies as a volunteer.<br>2. The volunteer presses the entrance to cooking food.<br>3. The volunteer puts the type of cooking he wants.<br>4. The volunteer clicks on "OK"|
+|Extensions (Errors)|The system can not confirm / save the cooking data entered by the volunteer|
+|Alternative scenarios|The system enters a state where it requests a retype|
+
+
+### UC3
+|Name of the scenario|Insert event/request|
+|---|---|
+|Leading actor|The administrator|
+|Purpose|The administrator enters the requested event|
+|Scope|Entered a request|
+|Level|The administrator|
+|Stakeholders and interests|The administrator: Interested in placing a request/event.<br>The Volunteer: Interested in accessing the event/request.|
+|Description|The administrator insert a request to the system.|
+|Trigger|The administrator logs on and selects a request entry option.|
+|Prerequisites|The administrator passed the login screen and successfully identified  as an administrator .|
+|Successful termination conditions|The administrator saving his request.|
+|Termination failure conditions|Failed to save request.|
+|A major success scenario|1. The administrator enters the system and identifies himself as an administrator.<br> 2. The administrator clicks on insert a request/event.<br>3. The administrator inserted the request.<br>4.The administrator clicks "Ok".|
+|Extensions (Errors)|The system can not insert the request / event that the administrator has entered.|
+|Alternative scenarios|The system will enter the state where it requests to re-enter the request/event.|
+
+
+### UC4
+|Name of the scenario|Donation from an external sources to the organization "Salametcom"|
+|---|---|
+|Leading actor|Donor|
+|Purpose|The donor wants to donate to the organization|
+|Scope|Financial contribution|
+|Level|Donors|
+|Stakeholders and interests|the organization|
+|Description|The donor donates to the organization|
+|Trigger|The donor enters the organization's web site and contributes.|
+|Prerequisites|The donor will enter the site and press "donate".|
+|Successful termination conditions|The donor contributed to the organization by payment.|
+|Termination failure conditions|The donation was unsuccessful for some reason.|
+|A major success scenario|1. The donor enters the organization's web site.<br>2. The donor enters the personal details.<br>3. The donor selects the desired amount for the donation.<br>4. The donor clicks "Ok".|
+|Extensions (Errors)|1.	The system can not confirm the donation.<br>2. The system can not communicate with payment.|
+|Alternative scenarios|The system request to reload the contribution.|
 
 ## User Stories
 |#|Story|Description|
