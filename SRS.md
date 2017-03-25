@@ -1,9 +1,5 @@
 # SRS - Software Requirements Specification
 
-### Prototype & Risk Status 
-
-###  [[SRS-Review-Summary]]
-
 ## Introduction
 ### Goal
 A web application that is dedicated to the volunteers and the management of the Salametcom organization, which allows a better and faster communication between the management and the volunteers.
