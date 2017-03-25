@@ -26,7 +26,7 @@ The volunteers - people who are interested in contributing to the organization o
 ### Actor & Stakeholגerד Table
 
 ### Main Use-case Diagram
-
+![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametcomUseCase.jpg)
 ### UC1
 
 ### UC2
