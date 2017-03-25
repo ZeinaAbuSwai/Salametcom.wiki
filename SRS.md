@@ -60,4 +60,4 @@ The users will logon using a device that supports a web application.
 - Confidentiality - a user who is not an administrator will not be able to view the reports or other users details.
 
 ## User Interface Prototype
-![salametcom web](https://zenseifalden.wixsite.com/slamtcom)
+https://zenseifalden.wixsite.com/slamtcom
