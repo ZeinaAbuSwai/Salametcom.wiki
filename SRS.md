@@ -20,7 +20,8 @@ The volunteers - people who are interested in contributing to the organization o
 
 ## Use cases
 ### Actor & Stakeholders
-Organization's administrators, volunteers, donors, people in need for help.
+- Actors: Organization's administrators, volunteers, donors, people in need for help.
+- Stakeholders: the organization.
 
 ### Main Use-case Diagram
 ![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametcomUseCase.jpg)
