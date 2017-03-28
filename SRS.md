@@ -20,8 +20,22 @@ The volunteers - people who are interested in contributing to the organization o
 
 ## Use cases
 ### Actor & Stakeholders
-- Actors: Organization's administrators, volunteers, donors, people in need for help.
-- Stakeholders: the organization.
+|Actor|Goal|
+|--|--|
+|Organization's administration|Adding voluntary events, sending sms through the website to volunteers, approve a volunteer's request to a be a part of a specific voluntary event, downloading a report with the over all number of voluntary hours|
+|Volunteers|Add themselves to voluntary events|
+|Donors|Donate money to the organization|
+|Anyone interested in contacting the organization|Sending the organization a message via the web app|
+|Paypal|Used for donation|
+|Facebook|Used when signing in/up by a volunteer or an admin|
+|Ipuzzle sms service|Used when an admin is interested in sending a message via the web app|
+
+|Stakeholders|
+|--|
+|The organization|
+|The volunteers|
+|Hospitals|
+
 
 ### Main Use-case Diagram
 ![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametcomUseCase.jpg)
