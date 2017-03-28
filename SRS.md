@@ -122,6 +122,7 @@ The users will logon using a device that supports a web application.
 - Security - the different areas will be protected.
 - Accessibility - every user will have access only to the appropriate area.
 - Confidentiality - a user who is not an administrator will not be able to view the reports or other users details.
+- The main language of the app should be Arabic.
 
 ## User Interface Prototype
 https://zenseifalden.wixsite.com/slamtcom
