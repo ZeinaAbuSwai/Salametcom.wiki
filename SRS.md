@@ -117,8 +117,7 @@ The volunteers - people who are interested in contributing to the organization o
 |US3|Monthly voluntary events calendar|A monthly calendar containing details of voluntary events(day, time, place, type of volunteering needed - transportation, translation, providing food ...). The administration can add new events, remove or edit events, and confirm a volunteer's request to sign up for an event|
 |US4|Sending messages/contact us|Parents of children staying at hospital, people in need, volunteers, and any other person who needs to contact the organization, may send a message through the web app|
 |US5|Donations|Donors will be redirected to the Paypal website or will download a specific document and fill it in|
-|US6|Signing in/up via Facebook|There is a possibility to register via Facebook, And receive a user name and password based on Facebook's information.
-Then login to his/her site will be by username and password.|
+|US6|Signing in/up via Facebook|There is a possibility to register via Facebook, And receive a user name and password based on Facebook's information.Then login to his/her site will be by username and password.|
 |US7|Sending SMS|The Organization's administration can send SMS messages to volunteers' phone,This thing will happen in exceptional cases when they need something right away.|
 
 ## Other / Non-functioanl Requirements
