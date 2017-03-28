@@ -117,12 +117,12 @@ The users will logon using a device that supports a web application.
 
 ### Additional Requirements
 - The app will load quickly and without malfunctions.
+- The main language of the app should be Arabic.
 - The app will be user friendly.
 - In the event of a malfunction, the app would be able to report the problem.
 - Security - the different areas will be protected.
 - Accessibility - every user will have access only to the appropriate area.
 - Confidentiality - a user who is not an administrator will not be able to view the reports or other users details.
-- The main language of the app should be Arabic.
 
 ## User Interface Prototype
 https://zenseifalden.wixsite.com/slamtcom
