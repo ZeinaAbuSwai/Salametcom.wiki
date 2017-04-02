@@ -69,7 +69,7 @@ The volunteers - people who are interested in contributing to the organization o
 |Prerequisites|The volunteer/The administrator Enters the page site "Salametcom web".|
 |Successful termination conditions|The volunteer/The administrator logged in.|
 |Termination failure conditions|The volunteer/The administrator can not logged in.|
-|A major success scenario|1. Signing in as a volunteer\administrator or Signing in via facebook as a volunteer\administrator.|2. will appear a massege "remember me?" if you press "yes" then the computer save the user name and the passward.|3. if you don't have a Username then you signing up.|4. if you register via facebook Then login to his/her site will be by username and passward.|
+|A major success scenario|1. Signing in as a volunteer\administrator or Signing in via facebook as a volunteer\administrator.<br>2. will appear a massege "remember me?" if you press "yes" then the computer save the user name and the passward.<br>3. if you don't have a Username then you signing up.<br>4. if you register via facebook Then login to his/her site will be by username and passward.
 |Extensions (Errors)|The system can not complete the signning in Process.|
 |Alternative scenarios|The system enters a state where it requests to re-register.|
 
