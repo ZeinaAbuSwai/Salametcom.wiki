@@ -40,41 +40,6 @@ The volunteers - people who are interested in contributing to the organization o
 ### Main Use-case Diagram
 ![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametUseCase.jpg)
 ### UC1
-|Name of the scenario|Enter a schedule according to needs|
-|---|---|
-|Leading actor|The volunteer|
-|Purpose|The volunteer wants to enter the hours during which he can volunteer|
-|Scope|Schedule|
-|Level|The volunteers|
-|Stakeholders and interests|Volunteer: wants to enter the hours he or she can attend. <br>Manager: Interested in knowing what times the volunteer can be present|
-|Description|The volunteer decides for which event he can volunteer according to his needs and the hours when he can be present|
-|Trigger|The volunteer enters the system and chooses the option of entering a system of hours according to the needs|
-|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
-|Successful termination conditions|The volunteer saves the data he entered|
-|Termination failure conditions|Failed to enter hours|
-|A major success scenario|1. The volunteer enters the system and identifies as a volunteer.<br>2. The volunteer clicks on entering a system of hours according to the needs.<br>3. The volunteer brings the hours he wants to volunteer.<br>4. The volunteer clicks "Ok".|
-|Extensions (Errors)|The system can not confirm/save the schedule data entered by the volunteer|
-|Alternative scenarios|The system will be in a state where it requests to re-enter hours|
-
-### UC2
-|Name of the scenario|Cooking food once a week|
-|---|---|
-|Leading actor|The volunteer|
-|Purpose|The volunteer wants to cook food for people in need|
-|Scope|Cooking|
-|Level|The volunteers|
-|Stakeholders and interests|The Volunteer:  want to cook food this week <br>The manager: would like to know which of the volunteers is cooking food for the current week|
-|Description|The volunteer decides that he wants to cook food for this week and specifies the type of cooking.|
-|Trigger|The volunteer enters the system and chooses the option of cooking food|
-|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
-|Successful termination conditions|The volunteer saves the data he entered|
-|Termination failure conditions|Feed type not accepted|
-|A major success scenario|1. The volunteer enters the system and identifies as a volunteer.<br>2. The volunteer presses the entrance to cooking food.<br>3. The volunteer puts the type of cooking he wants.<br>4. The volunteer clicks on "OK"|
-|Extensions (Errors)|The system can not confirm / save the cooking data entered by the volunteer|
-|Alternative scenarios|The system enters a state where it requests a retype|
-
-
-### UC3
 |Name of the scenario|Insert event/request|
 |---|---|
 |Leading actor|The administrator|
@@ -87,12 +52,62 @@ The volunteers - people who are interested in contributing to the organization o
 |Prerequisites|The administrator passed the login screen and successfully identified  as an administrator .|
 |Successful termination conditions|The administrator saving his request.|
 |Termination failure conditions|Failed to save request.|
-|A major success scenario|1. The administrator enters the system and identifies himself as an administrator.<br> 2. The administrator clicks on insert a request/event.<br>3. The administrator inserted the request.<br>4.The administrator clicks "Ok".|
+|A major success scenario|1.The administrator clicks on insert a request/event.<br>2. The administrator inserted the request.<br>3.The administrator clicks "Ok".<br>4. the request/event will apear on the Monthly voluntary events Schedule.
 |Extensions (Errors)|The system can not insert the request / event that the administrator has entered.|
 |Alternative scenarios|The system will enter the state where it requests to re-enter the request/event.|
 
+### UC2
+|Name of the scenario|sign in/sign up|
+|---|---|
+|Leading actor|The volunteer|
+|Purpose|
+|Scope|
+|Level|
+|Stakeholders and interests|
+|Description|
+|Trigger|
+|Prerequisites|
+|Successful termination conditions|
+|Termination failure conditions|
+|A major success scenario|
+|Extensions (Errors)|
+|Alternative scenarios|
+
+### UC3
+|Name of the scenario|Enter a schedule according to needs|
+|---|---|
+|Leading actor|The volunteer|
+|Purpose|The volunteer wants to enter the hours during which he can volunteer|
+|Scope|Schedule|
+|Level|The volunteers|
+|Stakeholders and interests|Volunteer: wants to enter the hours he or she can attend. <br>Manager: Interested in knowing what times the volunteer can be present|
+|Description|The volunteer decides for which event he can volunteer according to his needs and the hours when he can be present|
+|Trigger|The volunteer enters the system and chooses the option of entering a system of hours according to the needs|
+|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
+|Successful termination conditions|The volunteer saves the data he entered|
+|Termination failure conditions|Failed to enter hours|
+|A major success scenario|1. The volunteer clicks on entering a system of hours according to the needs.<br>2. The volunteer brings the hours he wants to volunteer.<br>3. The volunteer clicks "Ok".<br>4. his hour that can to volunteer sending to the administrator.<br>5. if the administrator accepted that then on the monthlu Schedule will appear that.
+|Extensions (Errors)|The system can not confirm/save the schedule data entered by the volunteer|
+|Alternative scenarios|The system will be in a state where it requests to re-enter hours|
 
 ### UC4
+|Name of the scenario|Cooking food once a week|
+|---|---|
+|Leading actor|The volunteer|
+|Purpose|The volunteer wants to cook food for people in need|
+|Scope|Cooking|
+|Level|The volunteers|
+|Stakeholders and interests|The Volunteer:  want to cook food this week <br>The manager: would like to know which of the volunteers is cooking food for the current week|
+|Description|The volunteer decides that he wants to cook food for this week and specifies the type of cooking.|
+|Trigger|The volunteer enters the system and chooses the option of cooking food|
+|Prerequisites|The volunteer passed the login screen and identified himself as a volunteer|
+|Successful termination conditions|The volunteer saves the data he entered|
+|Termination failure conditions|Feed type not accepted|
+|A major success scenario|1. The volunteer presses the entrance to cooking food.<br>2. The volunteer Declares that he want to cook this week.<br>3. The volunteer clicks on "OK". <br>4. on the Monthly Schedule will appear that he will cooking this week.
+|Extensions (Errors)|The system can not confirm / save the cooking data entered by the volunteer|
+|Alternative scenarios|The system enters a state where it requests a retype|
+
+### UC5
 |Name of the scenario|Donation from an external sources to the organization "Salametcom"|
 |---|---|
 |Leading actor|Donor|
@@ -105,8 +120,8 @@ The volunteers - people who are interested in contributing to the organization o
 |Prerequisites|The donor will enter the site and press "donate".|
 |Successful termination conditions|The donor contributed to the organization by payment.|
 |Termination failure conditions|The donation was unsuccessful for some reason.|
-|A major success scenario|1. The donor enters the organization's web site.<br>2. The donor enters the personal details.<br>3. The donor selects the desired amount for the donation.<br>4. The donor clicks "Ok".|
-|Extensions (Errors)|1.	The system can not confirm the donation.<br>2. The system can not communicate with payment.|
+|A major success scenario|1. The donor enters the organization's web site.<br>2. The donor press on the Button "donate".<br>3. Donors will be redirected to the Paypal website or will download a specific document and fill it in.
+|Extensions (Errors)|The system can not confirm the donation.|
 |Alternative scenarios|The system request to reload the contribution.|
 
 ## User Stories
