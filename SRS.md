@@ -59,19 +59,19 @@ The volunteers - people who are interested in contributing to the organization o
 ### UC2
 |Name of the scenario|sign in/sign up|
 |---|---|
-|Leading actor|The volunteer|
-|Purpose|
-|Scope|
-|Level|
-|Stakeholders and interests|
-|Description|
-|Trigger|
-|Prerequisites|
-|Successful termination conditions|
-|Termination failure conditions|
+|Leading actor|The volunteer/The administrator.|
+|Purpose|The volunteer/The administrator sign in/sign up on the salametcok web.|
+|Scope|sign in/sign up
+|Level|The volunteer/The administrator.
+|Stakeholders and interests|The volunteer/The administrator intersted to sign in/sign up to the Salametcom web.|
+|Description|The volunteer/The administrator sign in/sign up on the web.|
+|Trigger|The volunteer/The administrator and press "Log in".|
+|Prerequisites|The volunteer/The administrator Enters the page site "Salametcom web".|
+|Successful termination conditions|The volunteer/The administrator logged in.|
+|Termination failure conditions|The volunteer/The administrator can not logged in.|
 |A major success scenario|
-|Extensions (Errors)|
-|Alternative scenarios|
+|Extensions (Errors)|The system can not complete the signning in Process.|
+|Alternative scenarios|The system enters a state where it requests to re-register.|
 
 ### UC3
 |Name of the scenario|Enter a schedule according to needs|
