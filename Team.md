@@ -19,7 +19,9 @@
 
 Our team consists of 3 ladies, and 2 guys. Aged between 21 and 27.
 
-One of the ladies is from Russia, the other 4 members are Arabs from different parts of Israel (Jerusalem, Ramla, and Nazareth).  
+Each one of us comes from a different background, one of the ladies is from Russia, the other 4 members are Arabs from different parts of Israel (Jerusalem, Ramla, and Nazareth).  
+
+We are all studying to complete a B.Sc in software engineering. Each one has his/her own strengths and weaknesses, and some of us have a prior experience in working in the field. We will be all working together, helping, strengthening each other's weaknesses, and solving the problems that we may encounter throughout our work on this project.
   
 ## Client
 
