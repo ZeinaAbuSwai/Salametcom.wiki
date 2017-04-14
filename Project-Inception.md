@@ -32,8 +32,15 @@ We use a hybrid of waterfall and Scrum processes.
 |---|------|----------|----------|
 | 1 | Application load | High | Checking load throughout the process of developing |
 | 2 | Not finishing the project on time | High | Clear division of responsibilities, and always keeping the project manager updated in order to solve any foreseen obstacles |
-| 3 | Lack of knowledge in some coding languages| Medium | Team members are always there for each other. There's also always the possibility of online learning |
-| 4 | Changes in the requirements document | Low | Decide on a design rich in components|
+| 3 | Unreliable system information security | High | Consult with the course staff|
+| 4 | Lack of knowledge in some coding languages| Medium | Team members are always there for each other. There's also always the possibility of online learning |
+| 4 | Sophisticated requirements | Medium | Be honest with the organization representatives about our abilities, and decline in case it isn't something that we can handle|
+| 5 | Unfamiliarity with the development environment | Medium | Reading online material and consulting with the course staff|
+| 6 | More resources required for the application | Medium | Check available resources and compare to the requirements of the organization|
+| 7 | Changes in the requirements document | Low | Decide on a design rich in components|
+| 8 | Unsatisfied Client | Low | Monthly meetings with the organization representatives|
+| 9 | Code Loss | Low | Backup the code on cloud |
+
 
 ### Initial Architecture
 ![see here](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/UseCaseDiagram1.png)
