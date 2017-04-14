@@ -47,6 +47,7 @@ that they are unable to get otherwise, to organize fun-days for children who are
 0. We seek growth and learning.
 0. We are passionate.
 0. We respect each other.
+0. We are one team, and we complete each other.
 
 ## Team Communication
 
