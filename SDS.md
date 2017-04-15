@@ -20,6 +20,7 @@
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
+" Still the organization has not decided where to store. " 
 
 ### Non-functional Requirements
 
