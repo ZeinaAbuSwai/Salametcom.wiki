@@ -26,7 +26,7 @@
 #### Security
 
 ### Initial Test Plan (optional)
-#This is an initial test plan, We will change this later depending on the project.
+# This is an initial test plan, We will change this later depending on the project.
 - The option to access from any browser.
 - Check the connection between the monthly schedule between the management and the volunteers.
 - General reporting of volunteer and donor information.
