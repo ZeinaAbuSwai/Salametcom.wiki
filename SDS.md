@@ -8,6 +8,7 @@
 ### Sequence Diagram
 ### CRC diagram
 ### Deployment Diagrams
+#The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
 ## 3. Persistence
 " Still the organization has not decided where to store. "
 ## 4. Non-functional Requirements
