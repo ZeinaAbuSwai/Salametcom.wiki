@@ -30,6 +30,21 @@ The users will logon using a device that supports a web application.
 - Accessibility - every user will have access only to the appropriate area.
 - Confidentiality - a user who is not an administrator will not be able to view the reports or other users details.
 ## 5. Risk Management
+Severity, Probability: 1-LOW, 2- MEDIUM, 3-HIGH
+
+|   | Risk | Severity | Probability | Prevention |
+|---|------|----------|-------------|------------|
+| 1 | Application load | 3 | 2 | Checking load throughout the process of developing, and even after finishing |
+| 2 | Not finishing the project on time | 3 | 1 | Clear division of responsibilities, and always keeping the project manager updated in order to solve any foreseen obstacles |
+| 3 | Unreliable system information security | 3 | 1 | Consult with the course staff|
+| 4 | Lack of knowledge in some coding languages| 2 | 2 | Team members are always there for each other. There's also always the possibility of online learning |
+| 4 | Sophisticated requirements | 1 | 2 | Be honest with the organization representatives about our abilities, and decline in case it isn't something that we can handle|
+| 5 | Unfamiliarity with the development environment | 2 | 2 | Reading online material and consulting with the course staff|
+| 6 | More resources required for the application | 1 | 2 | Check available resources and compare to the requirements of the organization|
+| 7 | Changes in the requirements document | 2 | 1 | Decide on a design rich in components|
+| 8 | Unsatisfied Client | 2 | 1 | Monthly meetings with the organization representatives|
+| 9 | Code Loss | 3 | 1 | Backup the code on cloud |
+
 ## 6. User Manual
 ## 7. Test Plan 
 - The option to access from any browser.
