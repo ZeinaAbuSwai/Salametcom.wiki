@@ -40,7 +40,7 @@ Severity, Probability: 1-LOW, 2- MEDIUM, 3-HIGH
 | 4 | Lack of knowledge in some coding languages| 2 | 2 | Team members are always there for each other. There's also always the possibility of online learning |
 | 4 | Sophisticated requirements | 1 | 2 | Be honest with the organization representatives about our abilities, and decline in case it isn't something that we can handle|
 | 5 | Unfamiliarity with the development environment | 2 | 2 | Reading online material and consulting with the course staff|
-| 6 | More resources required for the application | 1 | 2 | Check available resources and compare to the requirements of the organization|
+| 6 | More resources required for the application | 1 | 1 | Check available resources and compare to the requirements of the organization|
 | 7 | Changes in the requirements document | 2 | 1 | Decide on a design rich in components|
 | 8 | Unsatisfied Client | 2 | 1 | Monthly meetings with the organization representatives|
 | 9 | Code Loss | 3 | 1 | Backup the code on cloud |
