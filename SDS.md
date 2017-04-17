@@ -35,5 +35,4 @@ The users will logon using a device that supports a web application.
 - The option to access from any browser.
 - Check the connection between the monthly schedule between the management and the volunteers.
 - General reporting of volunteer and donor information.
-- Select program language and IDE to use.
 - Server username and password to store the information.
