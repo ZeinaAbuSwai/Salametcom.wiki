@@ -9,7 +9,7 @@
 ### CRC diagram
 ### Deployment Diagrams
 The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
-![Deployment Diagram](Salametcom/download.png)
+![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/download.png)
 ## 3. Persistence
 " Still the organization has not decided where to store. "
 ## 4. Non-functional Requirements
