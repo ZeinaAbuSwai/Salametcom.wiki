@@ -13,45 +13,15 @@ This document is written on a technical level to address the technical departmen
 |---|------|----------|-------------|
 | 1 | Adding an event | When the administrator lists an upcoming event on the calendar| High |
 | 2| Request to volunteer | Volunteers request to volunteer in a specific event | High |
-High 
-An administrator accept the volunteer request to volunteer  
-Aceept the volunteering 
-3 
-High 
-The admin can write,open,edit monthly reports 
-Sending monthly reports 
-4 
-High 
-Donators donate money 
-donate 
-5 
-Medium 
-Admin can communicate users 
-comunication 
-6 
-Medium 
-Volunteeers can sign up  
-Sign up 
-7 
-Medium 
-Users and ad,ims can sign in 
-Sign in 
-8 
-Medium 
-Users and admins can edit their own information  
-Edit info 
-9 
-Medium 
-Volunteers can enter the hours they can volunteer according to thier schedule 
-Edit schedule 
-10 
-Medium 
-Hospitals can communicate with admins and request for volunteering event  
-Request for volunteer 
-11 
- 
-  
- 
+| 3| Accept the volunteering | An administrator accept the volunteer request to volunteer| High |
+| 4| Sending monthly reports |The admin can write,open,edit monthly reports  | High |
+| 5| Donate  | Donors donate money | High |
+| 6|Communication  | Admin can communicate users| Medium |
+| 7| Sign up |Volunteers can sign up    | Medium |
+| 8| Sign in | Users and admins can sign in | Medium |
+| 9| Edit info |Users and admins can edit their own information  |Medium |
+| 10| Edit schedule | Volunteers can enter the hours they can volunteer according to their schedule  | Medium |
+| 11|Request for volunteer|Hospitals can communicate with admins and request for volunteering event | Medium |
  
 ## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
