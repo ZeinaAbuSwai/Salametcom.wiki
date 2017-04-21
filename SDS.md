@@ -9,18 +9,10 @@ This document provides the architecture and design of the Salametcom web.  It wi
 This document is written on a technical level to address the technical department of the customer that will continue the Salametcom system and the team's technical management.
 ### Capability 
 
-Risk 
-Description 
-Main abiliy 
- 
-High 
-When the administrator lists an upcoming event on the calender  
-Adding an event 
-1 
-High 
-Volunteers request to volunteer in a specific event 
-Request to volunteer 
-2 
+|   | Description | Risk | Main Ability | 
+|---|------|----------|-------------|
+| 1 | Adding an event | When the administrator lists an upcoming event on the calendar| High |
+| 2| Request to volunteer | Volunteers request to volunteer in a specific event | High |
 High 
 An administrator accept the volunteer request to volunteer  
 Aceept the volunteering 
