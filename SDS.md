@@ -8,6 +8,59 @@ This document provides the architecture and design of the Salametcom web.  It wi
  
 This document is written on a technical level to address the technical department of the customer that will continue the Salametcom system and the team's technical management.
 ### Capability 
+
+Risk 
+Description 
+Main abiliy 
+ 
+High 
+When the administrator lists an upcoming event on the calender  
+Adding an event 
+1 
+High 
+Volunteers request to volunteer in a specific event 
+Request to volunteer 
+2 
+High 
+An administrator accept the volunteer request to volunteer  
+Aceept the volunteering 
+3 
+High 
+The admin can write,open,edit monthly reports 
+Sending monthly reports 
+4 
+High 
+Donators donate money 
+donate 
+5 
+Medium 
+Admin can communicate users 
+comunication 
+6 
+Medium 
+Volunteeers can sign up  
+Sign up 
+7 
+Medium 
+Users and ad,ims can sign in 
+Sign in 
+8 
+Medium 
+Users and admins can edit their own information  
+Edit info 
+9 
+Medium 
+Volunteers can enter the hours they can volunteer according to thier schedule 
+Edit schedule 
+10 
+Medium 
+Hospitals can communicate with admins and request for volunteering event  
+Request for volunteer 
+11 
+ 
+  
+ 
+ 
 ## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 ### Sequence Diagram
