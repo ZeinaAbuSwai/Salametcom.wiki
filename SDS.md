@@ -2,6 +2,11 @@
 
 ## 1. Main Product Features & Capabilities
 ### Introduction Document Goals
+This document will outline in detail the software architecture and design for Salametcom webapp. It will provide several views of the system's design in order to facilitate communication and understanding the system.  It intends to capture and convey the significant architectural and design decisions that have been made for Salametcom. 
+  
+This document provides the architecture and design of the Salametcom web.  It will show how the design will accomplish the functional and non-functional requirements detailed in the Software Requirements Specification (SRS) document.   
+ 
+This document is written on a technical level to address the technical department of the customer that will continue the Salametcom system and the team's technical management
 ### Capability 
 ## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
