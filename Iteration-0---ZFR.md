@@ -17,6 +17,7 @@ c. Preliminary documentation
 
 The first round design method Scram.
 
+
 ## Team Roles
 Scrum Master:
 Product Owner:
