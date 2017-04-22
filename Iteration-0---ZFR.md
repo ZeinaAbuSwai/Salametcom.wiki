@@ -32,9 +32,9 @@ who are the Administrator user can follow the actions of the volunteer users, up
 Volunteer user:
 they can update his/her personal information, enter when he/she can volunteer, and the type of help/volunteering that he/she can provide to the organization.
 
+##Issue Management
+[Our Issues]
 
-
-the following explains how to use our software.
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
