@@ -31,7 +31,7 @@ This document is written on a technical level to address the technical departmen
 ![Class Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/ClassDiagram.png)
 ### Deployment Diagrams
 The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
-![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram.jpg)
+![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram%20(1).jpg)
 ## 3. Persistence
 " Still the organization has not decided where to store. "
 ## 4. Non-functional Requirements
