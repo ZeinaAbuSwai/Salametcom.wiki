@@ -68,7 +68,7 @@ Severity, Probability: 1-LOW, 2- MEDIUM, 3-HIGH
 | 9 | Code Loss | 3 | 1 | Backup the code on cloud |
 
 ## 6. User Manual
-[User Manual](https://github.com/ZeinaAbuSwai/Salametcom/wiki/User-Manual)
+[User Manual Page](https://github.com/ZeinaAbuSwai/Salametcom/wiki/User-Manual)
 ## 7. Test Plan 
 - The option to access from any browser.
 - Check the connection between the monthly schedule between the management and the volunteers.
