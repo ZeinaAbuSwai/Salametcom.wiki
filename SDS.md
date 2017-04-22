@@ -27,7 +27,7 @@ This document is written on a technical level to address the technical departmen
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 ### Sequence Diagram
 ### CRC diagram
-![Class Diagram](Salametcom/Class/\Diagram.jpg)
+![Class Diagram](Salametcom/Class\Diagram.jpg)
 ### Deployment Diagrams
 The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
 ![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/download.png)
