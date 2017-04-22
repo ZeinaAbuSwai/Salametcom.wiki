@@ -17,9 +17,10 @@ c. Preliminary documentation
 
 The first round design method Scram.
 
-
-
 ## Team Roles
+Scrum Master:
+Product Owner:
+
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
