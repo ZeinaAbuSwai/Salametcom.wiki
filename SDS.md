@@ -7,7 +7,7 @@ This document will outline in detail the software architecture and design for Sa
 This document provides the architecture and design of the Salametcom web.  It will show how the design will accomplish the functional and non-functional requirements detailed in the Software Requirements Specification (SRS) document.   
  
 This document is written on a technical level to address the technical department of the customer that will continue the Salametcom system and the team's technical management.
-### Capability 
+### Capabilities 
 
 |   | Description | Risk | Main Ability | 
 |---|------|----------|-------------|
@@ -68,6 +68,7 @@ Severity, Probability: 1-LOW, 2- MEDIUM, 3-HIGH
 | 9 | Code Loss | 3 | 1 | Backup the code on cloud |
 
 ## 6. User Manual
+![User Manual](https://github.com/ZeinaAbuSwai/Salametcom/wiki/User-Manual)
 ## 7. Test Plan 
 - The option to access from any browser.
 - Check the connection between the monthly schedule between the management and the volunteers.
