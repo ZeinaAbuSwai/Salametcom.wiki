@@ -24,7 +24,7 @@ This document is written on a technical level to address the technical departmen
 | 11|Request for volunteer|Hospitals can communicate with admins and request for volunteering event | Medium |
  
 ## 2. UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+
 ### Sequence Diagram
 ![Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SiquenceDiagram.png)
 ### CRC diagram
