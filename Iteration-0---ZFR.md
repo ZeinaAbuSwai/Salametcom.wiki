@@ -5,6 +5,15 @@ Salametcom is a web app that is dedicated to the volunteers and the management o
  The app allows organizations to post requests about general or specific needs, and then the Volunteers can browse through
 this information through rhe wibsite.
 
+This document describes how to develop what is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
+
+Exploring the necessary development tools: 
+a. Display Prototype 
+b. Start using the version control system
+c. Preliminary documentation
+
+The first round design method Scram.
+
 ## Iteration Goals
 
 ## Team Roles
