@@ -26,7 +26,7 @@ This document is written on a technical level to address the technical departmen
 ## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 ### Sequence Diagram
-![Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SequenceDiagram.png)
+![Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SiquenceDiagram.png)
 ### CRC diagram
 ![Class Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/ClassDiagram.png)
 ### Deployment Diagrams
