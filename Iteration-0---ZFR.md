@@ -8,7 +8,7 @@ The app allows the organization to post requests and needs, and then the volunte
 ## Iteration Goals
 This document describes how to develop what is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
 
-Exploring the necessary development tools: 
+Exploring the necessary development tools:   
 a. Display Prototype   
 b. Start using the version control system  
 c. Preliminary documentation  
@@ -31,18 +31,30 @@ they are people who interested to Recognizes to our organization.
 
 ## Task Management
 #### links to [issues](https://github.com/ZeinaAbuSwai/Salametcom/issues) and [boards](https://github.com/ZeinaAbuSwai/Salametcom/projects/1) 
-#### Total Estimation  
-due date: 27/04/2017
-
+#### Total Estimation due date: 27/04/2017
 
 ## Documentation
-Relevant docs. diagrams
+[User Manual](https://github.com/ZeinaAbuSwai/Salametcom/wiki/User-Manual)
 
 ## Meeting Summaries
+|Date|Time|Details|Location|
+|----|----|-------|--------|
+|24/04/2017|16:30|meeting with Hanin|JCE|
+|25/04/2017|11:30|meeting with Yaacov|JCE|
+|27/04/2017|11:20|meeting with Hadas|JCE|
 
 ## Retrospective
-
+### Sequence Diagram
+![Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SiquenceDiagram.png)
+### CRC diagram
+![Class Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/ClassDiagram.png)
+### Deployment Diagrams
+The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
+![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram%20(1).jpg)
 
 ### Process, Methods & Tools
+- visual studio code
+- mvc5
+- angular2.js
 
 ## Next [[Iter1-MVP-XXX]] Planning
