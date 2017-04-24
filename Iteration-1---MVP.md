@@ -10,7 +10,7 @@
 [board](https://github.com/ZeinaAbuSwai/Salametcom/projects/1)  
 
 ## Tests  
-- [ ] Moving between Pages .
+- [ ] Moving between Pages.
 - [ ] Visuals tests to see our app design.
 
 ## Results  
