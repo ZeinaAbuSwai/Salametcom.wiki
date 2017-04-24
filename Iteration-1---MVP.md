@@ -12,4 +12,4 @@
 ## Tests  
 ## Results  
 ## Next iteration  
-[Iteration 2]()
+[Iteration 2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2)
