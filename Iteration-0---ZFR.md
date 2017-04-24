@@ -51,7 +51,7 @@ due date: 27/04/2017
 ![Class Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/ClassDiagram.png)
 ### Deployment Diagrams
 The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
-![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram%20(1).jpg)
+![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram%20MVC5.jpg)
 
 ### Process, Methods & Tools
 - visual studio code
