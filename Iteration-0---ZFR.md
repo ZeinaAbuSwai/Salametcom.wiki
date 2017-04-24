@@ -56,6 +56,6 @@ The Uml modeling describe the Physical components that are designed for our appl
 ### Process, Methods & Tools
 - visual studio code
 - mvc5
-- angular2.js
+
 
 ## Next [[Iter1-MVP-XXX]] Planning
