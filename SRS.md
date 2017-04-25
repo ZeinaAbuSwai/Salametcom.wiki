@@ -141,6 +141,7 @@ The app will include two areas with proper permissions: an area for the voluntee
 Our service will produce monthly reports as a summary for the volunteered hours.
 The required software: visual studio code , mvc5.
 
+
 ### Hardware Requirements
 A Database that will include the users details, contact information and a calendar that will list the possible dates and hours of volunteering for each volunteer.
 If the organization prefers to provide us with a server to upload the website on the network.
@@ -154,6 +155,9 @@ The users will logon using a device that supports a web application.
 - Security - the different areas will be protected.
 - Accessibility - every user will have access only to the appropriate area.
 - Confidentiality - a user who is not an administrator will not be able to view the reports or other users details.
+- Converting between English and Arabic.
+- When a volunteer signs up for an event, send an email to the organization's mail asking for their confirmation.
+
 
 ## User Interface Prototype
 https://zenseifalden.wixsite.com/slamtcom
