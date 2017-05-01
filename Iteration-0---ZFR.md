@@ -55,7 +55,10 @@ The Uml modeling describe the Physical components that are designed for our appl
 
 ### Process, Methods & Tools
 - visual studio code
-- mvc5
+- angular 
+- bootstrap
 
+### Prototype
+https://zenseifalden.wixsite.com/slamtcom
 
 ## Next [Iter1-MVP](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1---MVP)
