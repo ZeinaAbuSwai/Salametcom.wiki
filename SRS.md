@@ -158,6 +158,10 @@ The users will logon using a device that supports a web application.
 - Converting between English and Arabic.
 - When a volunteer signs up for an event, send an email to the organization's mail asking for their confirmation.
 
+###  Client feedback 
+- Cancel The page is connected to Facebook.
+- They are satisfied with the initial design of the site.
+- Remain only to sent to us what the colors of the pages, and how many forms to add to the Website.
 
 ## User Interface Prototype
 https://zenseifalden.wixsite.com/slamtcom
