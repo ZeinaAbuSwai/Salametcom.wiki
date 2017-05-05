@@ -1,7 +1,6 @@
 # Iteration 0 - Zero Feature Release
 
 ## Table of Contents
-***
 
 ####  * Introduction
 ####   * Iteration Goals
@@ -14,6 +13,7 @@
 ##### - Deployment Diagrams
 #### - Process, Methods & Tools
 #### - Prototype
+***
 
 ## Introduction
 Salametcom is a web app that is dedicated to the volunteers and the management of the Salametcom organization. Which allows a better and faster communication between the management and the volunteers. 
