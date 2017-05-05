@@ -1,5 +1,9 @@
 # Iteration 0 - Zero Feature Release
 
+##Table of Contents
+### Introduction
+#### Iteration Goals
+
 ## Introduction
 Salametcom is a web app that is dedicated to the volunteers and the management of the Salametcom organization. Which allows a better and faster communication between the management and the volunteers. 
 The app allows the organization to post requests and needs, and then the volunteers can browse through this information and sign up for what they find suitable.
