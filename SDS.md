@@ -4,18 +4,18 @@
 1.  ####  Main Product Features & Capabilities:
 *  #####   Introduction Document Goals
 *  #####   Capabilities 
-1.  ####  UML Modeling:
+2.  ####  UML Modeling:
 * ##### Sequence Diagram
 *  ##### CRC diagram
 *  ##### Deployment Diagrams
-1.  ####  Persistence
-1.  ####  Non-functional Requirements:
+3.  ####  Persistence
+4.  ####  Non-functional Requirements:
 *  #####  Software Requirements
 *  ##### Hardware Requirements
 *  #####  Additional Requirements
-1.  #### Risk Management
-1.  #### User Manual
-1.  #### Test Plan
+5.  #### Risk Management
+6.  #### User Manual
+7.  #### Test Plan
 ***
 ## 1. Main Product Features & Capabilities
 ### Introduction Document Goals
