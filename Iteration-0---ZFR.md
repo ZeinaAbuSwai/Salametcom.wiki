@@ -2,17 +2,17 @@
 
 ## Table of Contents
 
-1. ####  Introduction
-1. ####   Iteration Goals
-1. ####  How to use our app
-1. ####  Documentation
-1. #### Meeting Summaries
-1. #### Retrospective:
-* ##### Sequence Diagram
-* #####  CRC diagram
-* #####  Deployment Diagrams
-* ####  Process, Methods & Tools
-* #### Prototype
+*  ####  Introduction
+*  ####   Iteration Goals
+*  ####  How to use our app
+*  ####  Documentation
+* #### Meeting Summaries
+*  #### Retrospective:
+ ##### Sequence Diagram
+ #####  CRC diagram
+ #####  Deployment Diagrams
+ ####  Process, Methods & Tools
+ #### Prototype
 ***
 
 ## Introduction
