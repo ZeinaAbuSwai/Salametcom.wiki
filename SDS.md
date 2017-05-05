@@ -1,5 +1,22 @@
 # SDS - Software Design Specification
+## Table of Contents
 
+1.  ####  Main Product Features & Capabilities:
+*  #####   Introduction Document Goals
+*  #####   Capabilities 
+1.  ####  UML Modeling:
+* ##### Sequence Diagram
+*  ##### CRC diagram
+*  ##### Deployment Diagrams
+1.  ####  Persistence
+1.  ####  Non-functional Requirements:
+*  #####  Software Requirements
+*  ##### Hardware Requirements
+*  #####  Additional Requirements
+1.  #### Risk Management
+1.  #### User Manual
+1.  #### Test Plan
+***
 ## 1. Main Product Features & Capabilities
 ### Introduction Document Goals
 This document will outline in detail the software architecture and design for Salametcom webapp. It will provide several views of the system's design in order to facilitate communication and understanding the system.  It intends to capture and convey the significant architectural and design decisions that have been made for Salametcom. 
