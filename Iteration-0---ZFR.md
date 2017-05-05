@@ -8,11 +8,11 @@
 1. ####  Documentation
 1. #### Meeting Summaries
 1. #### Retrospective:
-*##### Sequence Diagram
-*#####  CRC diagram
-*#####  Deployment Diagrams
-*####  Process, Methods & Tools
-*#### Prototype
+* ##### Sequence Diagram
+* #####  CRC diagram
+* #####  Deployment Diagrams
+* ####  Process, Methods & Tools
+* #### Prototype
 ***
 
 ## Introduction
