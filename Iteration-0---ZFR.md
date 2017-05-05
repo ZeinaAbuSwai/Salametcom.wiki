@@ -1,12 +1,14 @@
 # Iteration 0 - Zero Feature Release
 
 ## Table of Contents
+***
+
 ####  * Introduction
-####  * Iteration Goals
+####   * Iteration Goals
 #### * How to use our app
-#### * Documentation
-#### * Meeting Summaries
-#### * Retrospective
+####  * Documentation
+#### *  Meeting Summaries
+####  * Retrospective
 ##### - Sequence Diagram
 ##### - CRC diagram
 ##### - Deployment Diagrams
