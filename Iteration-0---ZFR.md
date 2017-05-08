@@ -3,7 +3,7 @@
 ## Table of Contents
 
 *  ####  [Introduction](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#introduction-1)
-*  ####   Iteration Goals
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#iteration-goals-1)
 *  ####  How to use our app
 *  ####  Documentation
 * #### Meeting Summaries
