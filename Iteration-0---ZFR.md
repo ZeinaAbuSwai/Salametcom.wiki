@@ -7,7 +7,7 @@
 *  ####  [How to use our app](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#how-to-use-our-app-1)
 *  ####  [Documentation](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#documentation-1)
 * #### [Meeting Summaries](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#meeting-summaries-1)
-*  #### [Retrospective:](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#retrospective-1)
+*  #### Retrospective:
 1.  ##### [Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#sequence-diagram-1)
 1.  #####  [CRC diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#crc-diagram-1)
 1.  #####  [Deployment Diagrams](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#crc-diagram-1)
