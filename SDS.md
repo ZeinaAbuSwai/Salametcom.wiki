@@ -2,20 +2,20 @@
 ## Table of Contents
 
   #### 1. Main Product Features & Capabilities:
-*  #####   Introduction Document Goals
-*  #####   Capabilities 
+*  #####   [Introduction Document Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#introduction-document-goals-1)
+*  #####   [Capabilities](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#capabilities-1)
   #### 2. UML Modeling:
-* ##### Sequence Diagram
-*  ##### CRC diagram
-*  ##### Deployment Diagrams
-  #### 3. Persistence
+* ##### [Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#sequence-diagram-1)
+*  ##### [CRC diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#crc-diagram-1)
+*  ##### [Deployment Diagrams](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#deployment-diagrams-1)
+  #### 3. [Persistence](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#3-persistence-1)
   #### 4. Non-functional Requirements:
-*  #####  Software Requirements
-*  ##### Hardware Requirements
-*  #####  Additional Requirements
-  #### 5. Risk Management
-  #### 6. User Manual
-  #### 7. Test Plan
+*  #####  [Software Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#software-requirements-1)
+*  ##### [Hardware Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#hardware-requirements-1)
+*  #####  [Additional Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#additional-requirements-1)
+  #### 5. [Risk Management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#5-risk-management-1)
+  #### 6. [User Manual](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#6-user-manual-1)
+  #### 7. [Test Plan](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SDS#7-test-plan-1)
 ***
 ## 1. Main Product Features & Capabilities
 ### Introduction Document Goals
