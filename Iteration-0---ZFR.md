@@ -4,15 +4,15 @@
 
 *  ####  [Introduction](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#introduction-1)
 *  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#iteration-goals-1)
-*  ####  How to use our app
-*  ####  Documentation
-* #### Meeting Summaries
-*  #### Retrospective:
-1.  ##### Sequence Diagram
-1.  #####  CRC diagram
-1.  #####  Deployment Diagrams
-1.  #####  Process, Methods & Tools
-1.  ##### Prototype
+*  ####  [How to use our app](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#how-to-use-our-app-1)
+*  ####  [Documentation](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#documentation-1)
+* #### [Meeting Summaries](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#meeting-summaries-1)
+*  #### [Retrospective:](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#retrospective-1)
+1.  ##### [Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#sequence-diagram-1)
+1.  #####  [CRC diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#crc-diagram-1)
+1.  #####  [Deployment Diagrams](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#crc-diagram-1)
+1.  #####  [Process, Methods & Tools](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#process-methods--tools-1)
+1.  ##### [Prototype](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-0---ZFR#prototype-1)
 ***
 
 ## Introduction
