@@ -38,7 +38,7 @@ The volunteers - people who are interested in contributing to the organization o
 
 
 ### Main Use-case Diagram
-![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametUseCase.jpg)
+![diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SalametcomUseCase.jpg)
 ### UC1
 |Name of the scenario|Insert event/request|
 |---|---|
