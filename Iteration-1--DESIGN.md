@@ -11,5 +11,15 @@ build the design of the website
 - [ ] Visuals tests to see our app design.
 
 ## Results  
+we made the first design of the following pages : 
+* Home Page
+* Donors
+* Volunteers
+* Administration
+* Contact Us
+* Register
+* Login
+
+
 ## Next iteration  
 [Iteration 2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2)
