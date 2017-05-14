@@ -1,3 +1,10 @@
+## Table of Contents
+
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#iteration-goals)
+*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#issue-management)
+*  ####  [Tests](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#tests)
+* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#results)
+***
 
 ## Iteration Goals
 build the design of the website
