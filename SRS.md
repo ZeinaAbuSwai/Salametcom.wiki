@@ -1,5 +1,27 @@
 # SRS - Software Requirements Specification
+## Table of Contents
 
+*  ####  [Introduction:](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#introduction)
+1. ##### [Goal](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#goal)
+1. ##### [Tools](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#tools)
+1. ##### [Glossary](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#glossary)
+*  ####   [Use Cases :](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#use-cases)
+1. ##### [Actor & Stakeholders](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#actor--stakeholders)
+1. ##### [Main Use-case Diagram](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#main-use-case-diagram)
+* ###### [UC1](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#uc1)
+* ###### [UC2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#uc2)
+* ###### [UC3](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#uc3)
+* ###### [UC4](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#uc4)
+* ###### [UC5](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#uc5)
+1. ##### [User Stories](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#user-stories)
+*  ####  [Other/Non-functioanl Requirements :](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#other--non-functioanl-requirements)
+1. ##### [Software Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#software-requirements)
+1. ##### [Hardware Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#hardware-requirements)
+1. ##### [Additional Requirements](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#additional-requirements)
+1. ##### [Client feedback](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#client-feedback)
+*  ####  [User Interface Prototype](https://github.com/ZeinaAbuSwai/Salametcom/wiki/SRS#user-interface-prototype)
+
+***
 ## Introduction
 ### Goal
 A web application that is dedicated to the volunteers and the management of the Salametcom organization, which allows a better and faster communication between the management and the volunteers.
