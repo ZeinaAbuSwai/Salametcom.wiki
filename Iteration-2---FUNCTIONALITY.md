@@ -20,7 +20,7 @@ In this iteration we will work on the functionality of our website , for each pa
 * ### Contact Us Page:
 1.  Adding the Functionality of contact us page (when someone wants to contact the organization through the form found in the contact us page, the message gets to the administration's messages page).
 * ### Sign In page:
-      it will divided into two sections (Administration,Volunteers).
+   it will divided into two sections (Administration,Volunteers).
 1. Administration: one username and password for all the admins .
 1. Volunteers: Validate the username and password .
 * ### Sign Up :
@@ -30,19 +30,8 @@ In this iteration we will work on the functionality of our website , for each pa
 [issues](https://github.com/ZeinaAbuSwai/Salametcom/issues)  
 [board](https://github.com/ZeinaAbuSwai/Salametcom/projects/1)  
 
-## Tests  
-- [ ] Moving between Pages.
-- [ ] Visuals tests to see our app design.
-
 ## Results  
-we made the first design of the following pages : 
-* Home Page
-* Donors
-* Volunteers
-* Administration
-* Contact Us
-* Register
-* Login
+will be uploaded after we finish the iteration.
 
 
 ## Next iteration  
