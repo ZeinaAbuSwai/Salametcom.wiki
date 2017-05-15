@@ -1,15 +1,14 @@
 ## Table of Contents
 
-*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#iteration-goals)
-*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#issue-management)
-*  ####  [Tests](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#tests)
-* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#results)
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY#iteration-goals-1)
+*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY#issue-management-1)
+* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY#results-1)
 ***
 
 ## Iteration Goals
 In this iteration we will work on the functionality of our website , for each page we will add the following details:
 * ### home page:
-1.  messages from Managers(daily news).
+1.  messages from Managers (daily news).
 1.  upcoming events.
 1.  picture's of the events.
 * ### About us page:
@@ -35,4 +34,4 @@ will be uploaded after we finish the iteration.
 
 
 ## Next iteration  
-[Iteration 2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2)
+[Iteration 3](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR)
