@@ -30,8 +30,18 @@ In this iteration we will work on the functionality of our website , for each pa
 [board](https://github.com/ZeinaAbuSwai/Salametcom/projects/1)  
 
 ## Results  
-will be uploaded after we finish the iteration.
+- We were asked to postpone working on the following functionalities in the last iteration by the course staff:
+1. Sign In  
+2. Sign Up
+
+- Done
+1. Contact us 
+3. About us
+
+- Need some more work
+1. Donors - some links still need to be updated
+2. Home page divisions
 
 
 ## Next iteration  
-[Iteration 3](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR)
+[Iteration-3 CALENDAR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR)
