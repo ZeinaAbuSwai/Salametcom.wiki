@@ -29,4 +29,4 @@ we made the first design of the following pages :
 
 
 ## Next iteration  
-[Iteration 2](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2)
+[Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
