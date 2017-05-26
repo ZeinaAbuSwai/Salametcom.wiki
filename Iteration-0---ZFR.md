@@ -76,4 +76,4 @@ The Uml modeling describe the Physical components that are designed for our appl
 ### Prototype
 https://zenseifalden.wixsite.com/slamtcom
 
-## Next [Iter1-MVP](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1---MVP)
+## Next [Iteration-1 DESIGN](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN)
