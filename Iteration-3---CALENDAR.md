@@ -6,7 +6,7 @@
 ***
 
 ## Iteration Goals
-In this iteration we will work on Calendar functionality:
+In this iteration we will work on Calendar functionality and finish Home and Donors page:
 
 * ### calendar page:
 1. Design of Schedule Calendar.(Design)
