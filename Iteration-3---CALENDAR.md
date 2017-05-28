@@ -19,10 +19,6 @@ In this iteration we will work on Calendar functionality and finish Home and Don
 1.  upcoming events.
 1.  picture's of the events.
 
-* ###  Donors page:
-1. Adding link to download PDF file for the bank transfer.
-1. Adding link for PayPal.
-
 ## Issue management
 [issues](https://github.com/ZeinaAbuSwai/Salametcom/issues)  
 [board](https://github.com/ZeinaAbuSwai/Salametcom/projects/1)
