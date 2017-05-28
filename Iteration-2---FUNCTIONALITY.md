@@ -36,11 +36,11 @@ In this iteration we will work on the functionality of our website , for each pa
 
 - Done
 1. Contact us 
+2. Donors (added all needed information, a PayPal link and a downloadable pdf) 
 3. About us
 
 - Need some more work
-1. Donors - some links still need to be updated
-2. Home page divisions
+1. Home page divisions (3 parts)
 
 
 ## Next iteration  
