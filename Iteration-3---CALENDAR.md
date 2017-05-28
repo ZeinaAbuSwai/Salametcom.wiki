@@ -11,7 +11,7 @@ In this iteration we will work on Calendar functionality and finish Home and Don
 * ### calendar page:
 1. Design of Schedule Calendar.(Design)
 1. Schedule Volunteers to Events By Manager.(Functionality)
-1. Volunteer Report Event is Done.(Functionality)
+1. Volunteer signs up for an event.(Functionality)
 1. Adding New Event by Manager.(Functionality)
 
 * ### home page:
