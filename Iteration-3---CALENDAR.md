@@ -24,6 +24,13 @@ In this iteration we will work on Calendar functionality and finish Home and Don
 [board](https://github.com/ZeinaAbuSwai/Salametcom/projects/1)
 
 ## Results  
+* ### calendar page:
+1. Design of Schedule Calendar.(Design)
+1. Adding New Event by Manager.(Functionality)
+
+* ### home page:
+1.  messages from Managers (daily news).
+1.  upcoming events.
 
 ## Next iteration
 [Iteration-4 TEST-&-DEBUGGING](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---TEST-&-DEBUGGING)
