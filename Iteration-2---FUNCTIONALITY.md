@@ -42,6 +42,17 @@ In this iteration we will work on the functionality of our website , for each pa
 - Need some more work
 1. Home page divisions (3 parts)
 
+## Retrospective
+* As you can notice in the previous section, we've worked on the functionality for each page of our web application. After finishing the functionality of the pages we tested it .  
+* Each member of our group worked in this iteration on a specific part of the functionality , we have chosen this time to divide each functionality and each person worked on something , in the end we sat together and fixed some bugs and made work as a one web application with a common functionality for moving between pages.
+* The risk that we still had is the lack of knowledge in the coding languages , we improved our knowledge by learning from online courses and from helping each other .
+* We succeeded finishing the requirements for this iteration on time and we decided to continue planing for the next and the hardest iteration "The Calendar".
+* In the last iteration we figured out that we want a more functional design , we didn't wanted entering each page (section) by it self , so we have fixed the design and made it more functional , all of the pages are located on the home page and you move between them by scrolling down the page, or by clicking on the name of the section you want to reach, on the home navigation bar.
+* We met with the Salametcom organization people and show them the iteration final product and asked for their feedback , they asked to change a couple of things on the functionality and they asked also to change the language to Arabic , so we did that and showed them after the fixes and they got really impressed .
+
+* You can see here the iteration results :
+
+  #TODO ::Add Images
 
 ## Next iteration  
 [Iteration-3 CALENDAR](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR)
