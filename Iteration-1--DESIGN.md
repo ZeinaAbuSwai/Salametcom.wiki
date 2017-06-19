@@ -38,16 +38,16 @@ we made the first design of the following pages :
 
 * You can see here some of the first iteration results :
 
-* #### [Home Page]
+* #### Home Page
 
 <a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up3/1t3hnzmdnjka.jpg" border="0" alt="" /></a>
 
 <a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up2/lotihojmtldf.jpg" border="0" alt="" /></a>
 
-* #### login
+* #### Register
 <a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up1/erj1itont1zj.jpg" border="0" alt="" /></a>
 
-* #### Register
+* #### Login
 <a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up3/n3zejmtnz5ub.jpg" border="0" alt="" /></a>
 
 Next iteration  
