@@ -32,5 +32,20 @@ In this iteration we will work on Calendar functionality and finish Home and Don
 1.  messages from Managers (daily news).
 1.  upcoming events.
 
+## Retrospective
+* This is the most important iteration of our web app  and the hardest one "The Calendar" , as you saw before we should have done : the Adding,deleting and editing events on the Calendar .
+* Unfortunately we haven't finished this iteration on time , we finished only the adding events.
+* on this iteration all of us worked together as a team on the calendar.
+* The risk that we are still handling is the not finishing on time because it is very complicated technique .
+* we decided to continue with the things that we haven't done yet on iteration number 4
+* we met with Salametcom managment and they had no comments , everything is ok .
+
+* You can see here the iteration results :
+
+  #TODO ::Add Images
+
+
+
+
 ## Next iteration
 [Iteration-4 TEST-&-DEBUGGING](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---TEST-&-DEBUGGING)
