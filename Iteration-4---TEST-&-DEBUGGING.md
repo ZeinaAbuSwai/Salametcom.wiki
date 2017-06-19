@@ -2,9 +2,9 @@
 
 
 
-*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR#iteration-goals-1)
-*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR#issue-management-1)
-* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR/#results-1)
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---TEST-&-DEBUGGING#iteration-goals-1)
+*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---TEST-&-DEBUGGING#issue-management-1)
+* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---TEST-&-DEBUGGING#results-1)
 ***
 
 ## Iteration Goals
