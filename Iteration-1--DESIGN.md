@@ -29,6 +29,7 @@ we made the first design of the following pages :
 * Login
 
 ## Retrospective
+* As you can notice in the previous section, we've designed the pages of our web application. After 
 
 ## Next iteration  
 [Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
