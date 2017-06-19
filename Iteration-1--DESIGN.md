@@ -36,5 +36,10 @@ we made the first design of the following pages :
 * We figured out that we want a more functional design , we didn't wanted entering each page (section) by it self , so we decided for the next iteration to fix the design and make it more functional .
 * In the beginning of the iteration we met with the Salametcom organization people and we asked them for their design requirements, after we finished the iteration we met them again to show them the iteration final product and asked for their feedback , we got a positive feedback and motivation to continue to the next iteration.
 
-## Next iteration  
+#![](<a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up3/1t3hnzmdnjka.jpg" border="0" alt="" /></a>)# 
+![](<a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up2/lotihojmtldf.jpg" border="0" alt="" /></a>)
+![](<a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up1/erj1itont1zj.jpg" border="0" alt="" /></a>)
+![](<a href="http://www.siz.co.il/"><img src="http://up416.siz.co.il/up3/n3zejmtnz5ub.jpg" border="0" alt="" /></a>)
+
+Next iteration  
 [Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
