@@ -30,11 +30,11 @@ we made the first design of the following pages :
 
 ## Retrospective
 * As you can notice in the previous section, we've designed the pages of our web application. After finishing the design of the pages we tested it .  
-* Each member of our group worked in this iteration evenly , we sat all together for the whole week and decided to work together in the first iteration . First we have planned how do we see the web app we draw and wrote everything on a paper and then worked at it .
-* The risk that we still had is the lack of knowledge in the coding languages , we improved our knowledge by learning from online courses and helping each other .
-* we succeeded finishing the requirements for this iteration on time and we decided to continue planing for the next iteration.
-* We figured out that we want design more functional we didn't wanted entering each page (section) by it self , so we decided for the next iteration to fix the design and make it more functional .
-* in the beginning of the iteration we met with the Salametcom organization people and we asked for their design requirements, after we finished the iteration we met them again to show them the iteration final product and asked for their feedback , we got a positive feedback and motivation to continue to the next iteration.
+* Each member of our group worked in this iteration evenly , we sat all together for the whole week and decided to work together in the first iteration . First we have planned how do we see the web app, we draw and wrote everything on a paper and then we worked on it .
+* The risk that we still had is the lack of knowledge in the coding languages , we improved our knowledge by learning from online courses and from helping each other .
+* We succeeded finishing the requirements for this iteration on time and we decided to continue planing for the next iteration.
+* We figured out that we want a more functional design , we didn't wanted entering each page (section) by it self , so we decided for the next iteration to fix the design and make it more functional .
+* In the beginning of the iteration we met with the Salametcom organization people and we asked them for their design requirements, after we finished the iteration we met them again to show them the iteration final product and asked for their feedback , we got a positive feedback and motivation to continue to the next iteration.
 
 ## Next iteration  
 [Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
