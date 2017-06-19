@@ -1,10 +1,10 @@
 ## Table of Contents
 
-*  ####   [Iteration Goals](## Table of Contents
 
-*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR#iteration-goals-1)
-*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR#issue-management-1)
-* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-3---CALENDAR/#results-1)
+
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR#iteration-goals-1)
+*  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR#issue-management-1)
+* #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-4---CALENDAR/#results-1)
 ***
 
 ## Iteration Goals
