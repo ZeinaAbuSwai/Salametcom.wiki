@@ -4,6 +4,7 @@
 *  ####  [Issue management](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#issue-management)
 *  ####  [Tests](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#tests)
 * #### [Results](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#results)
+* #### [Retrospective](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN#retrospective)
 ***
 
 ## Iteration Goals
@@ -27,6 +28,7 @@ we made the first design of the following pages :
 * Register
 * Login
 
+## Retrospective
 
 ## Next iteration  
 [Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
