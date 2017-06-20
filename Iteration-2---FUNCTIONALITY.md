@@ -49,10 +49,6 @@ In this iteration we will work on the functionality of our website , for each pa
 * In the last iteration we figured out that we want a more functional design , we didn't wanted entering each page (section) by it self , so we have fixed the design and made it more functional , all of the pages are located on the home page and you move between them by scrolling down the page, or by clicking on the name of the section you want to reach, on the home navigation bar.
 * We met with the Salametcom organization people and show them the iteration final product and asked for their feedback , they asked to change a couple of things on the functionality and they asked also to change the language to Arabic , so we did that and showed them after the fixes and they got really impressed , this could be a complicated risk because the people of the Organization, changed their request in the middle of our work on the iteration but we handled it .
 
-* You can see here the iteration results :
-
-  #TODO ::Add Images
-
 * We succeeded finishing the requirements for this iteration on time and we decided to continue planing for the next and the hardest iteration "The Calendar".
 
 ## Next iteration  
