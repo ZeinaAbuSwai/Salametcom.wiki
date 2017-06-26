@@ -30,7 +30,7 @@ In this iteration we will work on Calendar functionality and finish what we have
 * We had the honor to work in this project , we learned so much from it ; we learned how to work together as a team , how to manage and divide the project into smaller missions and working on each mission in a specified time , we improved our programming skills and we also learned how to deal with the requirements changes from the Salametcom management.
 * We are very proud of the final product that we made in this short, you can check it out on the following link .
 * For those who want to improve the web app you can work on:
-* # calendar page:
+* #### calendar page:
 1. Scheduling Volunteers to Events By Manager.(Functionality)
 1. Scheduling Volunteers to Events By themselves.(Functionality)
-* # adding a gallery page.
+* #### adding a gallery page.
