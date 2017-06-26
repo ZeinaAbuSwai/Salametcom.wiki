@@ -34,3 +34,10 @@ In this iteration we will work on Calendar functionality and finish what we have
 1. Scheduling Volunteers to Events By Manager.(Functionality)
 1. Scheduling Volunteers to Events By themselves.(Functionality)
 * #### adding a gallery page.
+
+
+## Summary
+We started as a 5 individual people in the course of "software engineering" , we had to work on a software project for the salametcom organization , we had a long way , hard work, but in the end we reached to the end of the Project,
+We want to thank every person that helped us in the way to reach the success of this final product : Dr. Reuven Yagel , Mr. Yaakov Hatam , Miss Hadas Tzur , and The Salametcom Team .
+
+
